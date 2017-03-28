@@ -15,12 +15,24 @@
 
 ## JXBrowser
 
+* [Official web site](https://www.teamdev.com/jxbrowser)
+
 ### Pros
+* Complete Chromium port to Swing AND JavaFX
+* Almost same as Chrome, which is the most widely used web browser today
+* 
+
 ### Cons
+* Commercial software, not open source
+* Initialization takes 10~15 seconds
+    * But can be initialized in background thread
 
 ## Electron
 
 ### Pros
+* Real Chromium browser
+* Maintained by large community
+* 
 
 ### Cons
 * Essentially, this approach is running two separate applications 
