@@ -1,5 +1,10 @@
 # Browser Integration to Swing Application
 
+## Some results from test web sites
+
+https://github.com/keiono/java-browser-tests/issues/1
+
+
 ## JavaFX WebView
 
 * [JavaFX: Adding HTML Content to JavaFX Applications](http://docs.oracle.com/javase/8/javafx/embedded-browser-tutorial/overview.htm#JFXWV135)
@@ -35,4 +40,6 @@
 * 
 
 ### Cons
-* Essentially, this approach is running two separate applications 
+* Essentially, this approach is running two separate applications
+* Needs custom window manager and communication channel
+* Deployment - Needs platform-dependent binaries (~50M per platform)  
